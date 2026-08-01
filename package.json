@@ -1,0 +1,19 @@
+{
+  "name": "botjeal-response-gateway",
+  "version": "1.1.0",
+  "description": "An HTTP-first OpenAI response gateway for stream automation, chat tools, moderation workflows, and local software.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "check": "node --check index.js && node --check openai_operations.js && node --check context_builder.js && node --check event_normalizer.js && node --check response_gateway.js && node --check response_profiles.js"
+  },
+  "author": "dotjeal",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "openai": "^6.34.0"
+  },
+  "keywords": []
+}

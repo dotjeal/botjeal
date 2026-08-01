@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+.botjeal.pid
+
+# Environment and local secrets
+.env
+.env.local
+*.env.*
+
+# Generated local assets
+public/file.mp3
+public/file.wav
+file.mp3

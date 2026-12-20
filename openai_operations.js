@@ -66,9 +66,13 @@ export class OpenAIOperations {
     }
 
     async make_decision_call(messages, profile = {}) {
+        const supportsLunaReasoning = this.model_name === "gpt-6-luna" || this.model_name === "gpt-5.6-luna";
+        const reasoning = supportsLunaReasoning ? {effort: profile.reasoningEffort ?? "none"} : undefined;
+        const reasoningEnabled = reasoning !== undefined && reasoning.effort !== "none";
+
         try {
             const response = await this.openai.responses.create({
-                model: profile.model || this.model_name,
+                model: this.model_name,
                 input: messages.map(message => ({
                     role: message.role === "system" ? "developer" : message.role,
                     content: message.content,
@@ -92,8 +96,9 @@ export class OpenAIOperations {
                         },
                     },
                 },
-                temperature: profile.temperature ?? 0.7,
-                max_output_tokens: profile.max_tokens || 180,
+                reasoning,
+                temperature: reasoningEnabled ? undefined : profile.temperature ?? 0.7,
+                max_output_tokens: reasoningEnabled ? 1024 : profile.max_tokens || 180,
                 store: false,
             });
 

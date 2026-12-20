@@ -16,7 +16,7 @@ const parseBoolean = (value, defaultValue = false) => {
 const PORT = parseInt(process.env.PORT) || 7345;
 const HISTORY_LENGTH = parseInt(process.env.HISTORY_LENGTH) || 50;
 const OPENAI_API_KEY = process.env.OPENAI_API_KEY;
-const MODEL_NAME = process.env.MODEL_NAME || "gpt-4o-mini";
+const MODEL_NAME = process.env.MODEL_NAME || "gpt-6-luna";
 const ENABLE_GPT_ROUTE = parseBoolean(process.env.ENABLE_GPT_ROUTE, false);
 const GPT_ROUTE_TOKEN = process.env.GPT_ROUTE_TOKEN;
 

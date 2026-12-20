@@ -24,6 +24,7 @@ SPOTIFY_REDIRECT_URI=http://localhost:7392/callback
 4. Start Spoted:
 
 ```bash
+npm ci
 npm start
 ```
 

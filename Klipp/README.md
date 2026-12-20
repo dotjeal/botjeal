@@ -19,6 +19,7 @@ TWITCH_TARGET_ID=
 3. Start Klipp:
 
 ```bash
+npm ci
 npm start
 ```
 

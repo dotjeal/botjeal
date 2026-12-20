@@ -1,16 +1,36 @@
 # Dependencies
 node_modules/
 
-# Logs
+# Logs and temp files
 *.log
-.botjeal.pid
+*.tmp
 
-# Environment and local secrets
+# Environment
 .env
 .env.local
 *.env.*
 
-# Generated local assets
-public/file.mp3
-public/file.wav
-file.mp3
+# Editors
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build outputs
+dist/
+build/
+*.min.js
+*.bundle.js
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Runtime state and credentials
+*.pid
+.spotify-token.json
+!.env.example

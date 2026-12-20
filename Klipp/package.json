@@ -1,0 +1,17 @@
+{
+  "name": "klipp",
+  "version": "0.1.0",
+  "description": "A tiny Twitch latest-clip overlay server for OBS browser sources.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "check": "node --check index.js && node --check public/overlay.js"
+  },
+  "author": "dotjeal",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1"
+  }
+}

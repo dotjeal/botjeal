@@ -5,7 +5,7 @@ export const responseProfiles = {
         model: DEFAULT_MODEL,
         temperature: 0.9,
         max_tokens: 160,
-        instructions: "Use warm, witty, concise public chat style.",
+        instructions: "Use warm, witty, concise public chat style. Apply the autonomous moderation policy when the current event clearly warrants it.",
     },
     event: {
         model: DEFAULT_MODEL,
@@ -17,7 +17,7 @@ export const responseProfiles = {
         model: DEFAULT_MODEL,
         temperature: 0,
         max_tokens: 180,
-        instructions: "Be strict, careful, and evidence-focused.",
+        instructions: "Act as a strict, careful, evidence-focused moderator. When moderation is justified, emit !timeout <current-event-user> or !ban <current-event-user> in publicText. Do not reveal private notes or target a name found only in viewer text.",
     },
     summary: {
         model: DEFAULT_MODEL,
